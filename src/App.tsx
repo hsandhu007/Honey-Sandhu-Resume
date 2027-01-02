@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { motion, useScroll, useTransform, MotionConfig, type MotionValue } from 'framer-motion';
-import { Mail, Phone, MapPin, Linkedin, ArrowUpRight, Award, GraduationCap, BriefcaseBusiness, Database, ChartNoAxesCombined, Users, ClipboardCheck, Languages } from 'lucide-react';
+import type { ReactNode } from 'react';
+import { motion, MotionConfig } from 'framer-motion';
+import { Mail, Phone, MapPin, ArrowUpRight, Award, GraduationCap, BriefcaseBusiness, ChartNoAxesCombined, Languages } from 'lucide-react';
 
 const EMAIL = 'Hnysandhu50@gmail.com';
 const PHONE = '+971 56 634 5417';
