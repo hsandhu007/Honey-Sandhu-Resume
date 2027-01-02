@@ -6,3 +6,22 @@
 html,body,#root{background:#0C0C0C;font-family:'Kanit',sans-serif}
 html{scroll-behavior:smooth}
 .hero-heading{background:linear-gradient(180deg,#646973 0%,#BBCCD7 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* Scroll-driven 3D career scene */
+.character-journey{height:260vh;background:radial-gradient(ellipse at 50% 55%,#26202c 0%,#111016 48%,#09090c 100%);color:#D7E2EA}
+.character-journey-sticky{height:100vh;min-height:620px;isolation:isolate;perspective:1200px}
+.journey-grid{z-index:-2;opacity:.24;background-image:linear-gradient(rgba(215,226,234,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.12) 1px,transparent 1px);background-size:58px 58px;transform:perspective(650px) rotateX(62deg) scale(1.8) translateY(18%);transform-origin:center bottom;mask-image:linear-gradient(to bottom,transparent 3%,#000 50%,#000 85%,transparent)}
+.journey-glow{z-index:-1;border-radius:50%;filter:blur(90px);pointer-events:none}
+.journey-glow-one{width:38vw;height:38vw;left:4%;bottom:0;background:rgba(157,31,133,.18)}
+.journey-glow-two{width:30vw;height:30vw;right:3%;top:18%;background:rgba(91,77,180,.16)}
+.journey-accent{background:linear-gradient(100deg,#e4b8dc,#a58be9 55%,#f1b17d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.journey-floor{height:2px;background:linear-gradient(90deg,transparent,rgba(211,175,225,.7),rgba(140,134,210,.55),transparent);box-shadow:0 0 32px rgba(190,100,200,.35)}
+.journey-person{transform-style:preserve-3d;filter:drop-shadow(0 25px 32px rgba(0,0,0,.5));transform-origin:center bottom}
+.journey-person img{max-height:72vh;object-position:center bottom;filter:drop-shadow(0 0 24px rgba(227,185,226,.12));border-radius:0 0 34px 34px}
+.journey-person-shadow{position:absolute;left:12%;right:12%;bottom:-2%;height:8%;border-radius:50%;background:rgba(0,0,0,.7);filter:blur(20px);transform:rotateX(68deg)}
+.journey-milestone{border-left:1px solid rgba(215,226,234,.35);padding:2px 0 4px 16px;backdrop-filter:blur(3px)}
+.journey-milestone span{font-size:clamp(8px,.8vw,11px);letter-spacing:.25em;color:#d9a9d4}
+.journey-milestone h3{font-size:clamp(15px,2vw,25px);font-weight:700;text-transform:uppercase;line-height:1.1;margin:7px 0}
+.journey-milestone p{font-size:clamp(11px,1.1vw,14px);line-height:1.5;color:rgba(215,226,234,.65);max-width:340px}
+@media(max-width:640px){.character-journey{height:230vh}.character-journey-sticky{min-height:560px}.journey-person{left:2%;bottom:9%;width:54vw;min-width:160px}.journey-person img{max-height:55vh}.journey-milestones{right:4%;top:39%;width:48vw;gap:18px}.journey-milestone{padding-left:9px}.journey-milestone h3{font-size:13px}.journey-milestone p{font-size:10px}.journey-milestone span{font-size:8px}.journey-grid{background-size:38px 38px}}
+@media(prefers-reduced-motion:reduce){.character-journey-sticky{perspective:none}}
