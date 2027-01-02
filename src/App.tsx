@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { motion, MotionConfig } from 'framer-motion';
-import { Mail, Phone, MapPin, ArrowUpRight, Award, GraduationCap, BriefcaseBusiness, ChartNoAxesCombined, Languages } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUpRight, Award, GraduationCap, Briefcase, BarChart3, Languages } from 'lucide-react';
 
 const EMAIL = 'Hnysandhu50@gmail.com';
 const PHONE = '+971 56 634 5417';
