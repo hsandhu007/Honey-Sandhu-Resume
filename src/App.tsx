@@ -172,7 +172,7 @@ function Credentials() {
       </div>
     </div>
     <div className="mt-14">
-      <h3 className="mb-6 flex items-center gap-3 text-2xl font-black uppercase"><ChartNoAxesCombined /> Core & Technical Skills</h3>
+      <h3 className="mb-6 flex items-center gap-3 text-2xl font-black uppercase"><BarChart3 /> Core & Technical Skills</h3>
       <div className="flex flex-wrap gap-2">{skills.map(skill => <span key={skill} className="rounded-full border border-black/10 bg-white/70 px-4 py-2 text-sm text-black/75">{skill}</span>)}</div>
     </div>
     <div className="mt-14">
@@ -189,7 +189,7 @@ function Contact() {
       <a href={`mailto:${EMAIL}`} className="rounded-3xl border border-white/10 bg-white/[.04] p-6 transition-colors hover:border-[#d7ff3f]/60"><Mail className="mb-8 text-[#d7ff3f]"/><p className="text-xs uppercase tracking-widest text-white/45">Email</p><p className="mt-2 break-all font-semibold">{EMAIL}</p></a>
       <a href={`tel:${PHONE.replace(/ /g,'')}`} className="rounded-3xl border border-white/10 bg-white/[.04] p-6 transition-colors hover:border-[#d7ff3f]/60"><Phone className="mb-8 text-[#d7ff3f]"/><p className="text-xs uppercase tracking-widest text-white/45">Phone</p><p className="mt-2 font-semibold">{PHONE}</p></a>
       <div className="rounded-3xl border border-white/10 bg-white/[.04] p-6"><MapPin className="mb-8 text-[#d7ff3f]"/><p className="text-xs uppercase tracking-widest text-white/45">Location</p><p className="mt-2 font-semibold">Abu Dhabi, UAE</p></div>
-      <div className="rounded-3xl border border-white/10 bg-white/[.04] p-6"><BriefcaseBusiness className="mb-8 text-[#d7ff3f]"/><p className="text-xs uppercase tracking-widest text-white/45">Nationality</p><p className="mt-2 font-semibold">Indian</p></div>
+      <div className="rounded-3xl border border-white/10 bg-white/[.04] p-6"><Briefcase className="mb-8 text-[#d7ff3f]"/><p className="text-xs uppercase tracking-widest text-white/45">Nationality</p><p className="mt-2 font-semibold">Indian</p></div>
     </div>
     <div className="mt-10"><a href={`mailto:${EMAIL}?subject=${encodeURIComponent('Professional enquiry')}`} className="inline-flex items-center gap-3 rounded-full bg-[#d7ff3f] px-7 py-4 font-bold uppercase tracking-wider text-[#10120b]">Send an Email <ArrowUpRight size={18}/></a></div>
   </section>;
