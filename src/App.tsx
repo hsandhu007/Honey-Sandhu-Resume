@@ -72,7 +72,7 @@ function Hero() {
       <div className="absolute left-1/2 -translate-x-1/2 z-10 top-1/2 -translate-y-1/2 sm:top-auto sm:translate-y-0 sm:bottom-0 w-[250px] sm:w-[300px] md:w-[360px] lg:w-[420px]">
         <FadeIn delay={0.6}>
           <Magnet>
-            <img src="./honey.png" alt="Honey Sandhu" className="w-full rounded-t-[999px] rounded-b-[40px]" />
+            <img src="./Gemini_Generated_Image_70d3f3d0871edf50.png" alt="Honey Sandhu" className="w-full rounded-t-[999px] rounded-b-[40px]" />
           </Magnet>
         </FadeIn>
       </div>
@@ -96,7 +96,7 @@ const GIFS = ('space-voyage-preview-eECLH3Yc codenest-preview-Cgppc2qV vex-ventu
   'luminex-preview-CxOP7ce6 celestia-preview-0yO3jXO8').split(' ').map(n => `https://motionsites.ai/assets/hero-${n}.gif`);
 
 function Marquee() {
-  const ref = useRef<HTMLElement>(null);
+  const ref = useRef<HTMLElementTagNameMap['section']>(null);
   const [offset, setOffset] = useState(0);
   useEffect(() => {
     const onScroll = () => {
