@@ -89,6 +89,59 @@ function Hero() {
   );
 }
 
+
+function CharacterJourney() {
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end end'] });
+  const x = useTransform(scrollYProgress, [0, 0.5, 1], ['-7vw', '5vw', '17vw']);
+  const y = useTransform(scrollYProgress, [0, 0.25, 0.5, 0.75, 1], ['5vh', '-2vh', '4vh', '-2vh', '3vh']);
+  const rotateY = useTransform(scrollYProgress, [0, 0.5, 1], [-16, 0, 14]);
+  const rotateZ = useTransform(scrollYProgress, [0, 0.25, 0.5, 0.75, 1], [-2, 2, -2, 2, -1]);
+  const scale = useTransform(scrollYProgress, [0, 0.5, 1], [0.78, 1, 1.12]);
+  const first = useTransform(scrollYProgress, [0, 0.18, 0.34], [0.25, 1, 0.25]);
+  const second = useTransform(scrollYProgress, [0.32, 0.52, 0.7], [0.25, 1, 0.25]);
+  const third = useTransform(scrollYProgress, [0.66, 0.84, 1], [0.25, 1, 1]);
+  return (
+    <section ref={ref} className="character-journey relative" aria-label="Career journey">
+      <div className="character-journey-sticky sticky top-0 min-h-screen overflow-hidden flex items-center">
+        <div className="journey-grid absolute inset-0" />
+        <div className="journey-glow journey-glow-one absolute" />
+        <div className="journey-glow journey-glow-two absolute" />
+        <div className="absolute left-6 sm:left-10 top-10 sm:top-14 z-20 max-w-[520px]">
+          <p className="text-xs sm:text-sm tracking-[0.35em] uppercase text-[#D7E2EA]/60 mb-4">The journey so far</p>
+          <h2 className="font-black uppercase leading-[0.88] text-[#D7E2EA]" style={{fontSize:'clamp(2.5rem,7vw,6.5rem)'}}>Built through<br/><span className="journey-accent">every move.</span></h2>
+        </div>
+        <div className="journey-floor absolute left-0 right-0 bottom-[10%]" />
+        <motion.div className="journey-person absolute z-10 left-[8%] sm:left-[16%] bottom-[11%] w-[48vw] max-w-[430px] min-w-[230px]"
+          style={{ x, y, rotateY, rotateZ, scale, transformPerspective: 1000 }}>
+          <div className="journey-person-shadow" />
+          <img
+            src="https://raw.githubusercontent.com/hsandhu007/Honey-Sandhu-Resume/main/Gemini_Generated_Image_70d3f3d0871edf50.png"
+            alt="Honey Sandhu — portrait"
+            className="relative z-10 w-full h-auto object-contain"
+            loading="lazy"
+          />
+        </motion.div>
+        <div className="journey-milestones absolute z-20 right-5 sm:right-10 md:right-[9%] top-[31%] w-[min(46vw,490px)] flex flex-col gap-5 sm:gap-8">
+          <motion.article style={{opacity:first}} className="journey-milestone">
+            <span>01 / THE FOUNDATION</span><h3>Warehouse operations</h3>
+            <p>Learning the operation from the ground up — pace, accuracy and execution.</p>
+          </motion.article>
+          <motion.article style={{opacity:second}} className="journey-milestone">
+            <span>02 / LEADING QUALITY</span><h3>Audit &amp; team leadership</h3>
+            <p>Driving standards, coaching teams and turning root-cause findings into action.</p>
+          </motion.article>
+          <motion.article style={{opacity:third}} className="journey-milestone">
+            <span>03 / WHAT'S NEXT</span><h3>Smarter workflows</h3>
+            <p>Connecting operations, data and digital tools to make work better.</p>
+          </motion.article>
+        </div>
+        <div className="absolute bottom-7 left-6 sm:left-10 z-20 text-[#D7E2EA]/50 text-[10px] sm:text-xs uppercase tracking-[0.28em]">Scroll to move through the journey <span aria-hidden>↓</span></div>
+      </div>
+    </section>
+  );
+}
+
 const GIFS = ('space-voyage-preview-eECLH3Yc codenest-preview-Cgppc2qV vex-ventures-preview-BczMFIiw stellar-ai-v2-preview-DjvxjG3C ' +
   'asme-preview-B_nGDnTP transform-data-preview-Cx5OU29N vitara-preview-Cjz2QYyU terra-preview-BFjrCr7T skyelite-preview-DHaZIgUv ' +
   'aethera-preview-DknSlcTa designpro-preview-D8c5_een stellar-ai-preview-D3HL6bw1 xportfolio-preview-D4A8maiC orbit-web3-preview-BXt4OttD ' +
@@ -272,7 +325,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <main className="bg-[#0C0C0C]" style={{ overflowX: 'clip' }}>
-        <Hero /><Marquee /><About /><Services /><Projects />
+        <Hero /><CharacterJourney /><Marquee /><About /><Services /><Projects />
         <footer id="contact" className="flex flex-col items-center gap-6 py-20 px-5 text-[#D7E2EA]">
           <ContactButton />
           <a href={`mailto:${EMAIL}`} className="flex items-center gap-2"><Mail size={18} />{EMAIL}</a>
