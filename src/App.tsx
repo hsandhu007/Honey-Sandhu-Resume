@@ -72,7 +72,7 @@ function Hero() {
       <div className="absolute left-1/2 -translate-x-1/2 z-10 top-1/2 -translate-y-1/2 sm:top-auto sm:translate-y-0 sm:bottom-0 w-[250px] sm:w-[300px] md:w-[360px] lg:w-[420px]">
         <FadeIn delay={0.6}>
           <Magnet>
-            <img src="./Gemini_Generated_Image_70d3f3d0871edf50.png" alt="Honey Sandhu" className="w-full rounded-t-[999px] rounded-b-[40px]" />
+            <img src="https://raw.githubusercontent.com/hsandhu007/Honey-Sandhu-Resume/main/Gemini_Generated_Image_70d3f3d0871edf50.png" alt="Honey Sandhu" className="w-full rounded-t-[999px] rounded-b-[40px]" />
           </Magnet>
         </FadeIn>
       </div>
